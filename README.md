@@ -24,7 +24,7 @@ The standalone version of [Laravel's Blade templating engine](https://laravel.co
 | 1.2.x  | 7.0+    | 5.5 - 6.x                   |
 | 1.1.x  | -       | 5.1+                        |
 
-Version 1.10.x is tested on PHP 8.4 - 8.5 with Laravel 12.x, and PHP 8.4 - 8.6 with Laravel 13.x.
+Version 1.10.x is tested on PHP 8.4 - 8.5 with illuminate 12.x, and PHP 8.4 - 8.6 with illuminate 13.x.
 
 ## Installation
 
