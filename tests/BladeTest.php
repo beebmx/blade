@@ -150,6 +150,21 @@ test('extends', function () {
         ->toEqual(expected('extends'));
 });
 
+test('compiles views into the cache path', function () {
+    $path = realpath('tests/fixtures/views/basic.blade.php');
+    $compiled = $this->blade->compiler()->getCompiledPath($path);
+
+    if (file_exists($compiled)) {
+        unlink($compiled);
+    }
+
+    $this->blade->render('basic');
+
+    expect($compiled)
+        ->toStartWith('tests/fixtures/cache')
+        ->and(file_exists($compiled))->toBeTrue();
+});
+
 test('basic without set application', function () {
     $blade = new Blade('tests/fixtures/views', 'tests/fixtures/cache');
     expect(trim($blade->make('basic')))
